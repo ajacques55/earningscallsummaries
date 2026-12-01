@@ -48,7 +48,7 @@
 <footer>
   <div class="wrap">
     <p><b>How to read this.</b> Each page is built from the earnings release, press coverage and the call transcript where available; the sources line on each page says which. Statements of fact trace to a cited source; "our read" marks inference. Text-only analysis, no audio. Not investment advice.</p>
-    <p><b>Snapshot cards</b> are not call analysis. They show the latest reported EPS against the Yahoo Finance consensus estimate and the stock move on the first trading session after the report. Yahoo's EPS basis can differ from a company's adjusted figure, and some REITs and financials report oddly, so treat the beat/miss label as a rough guide. Full one-pagers are written from the transcript.</p>
+    <p><b>Stock moves</b> are the close-to-close change on the first trading session after the report reached the market (same day for pre-open reporters, next session for after-close reporters), from Yahoo Finance daily closes. Where a company released before or after hours and the timing was not stated in the source, the session is inferred from the opening gap. A few companies held no call this quarter (pending mergers, or no call policy); their pages say so and use the release and filings.</p>
     <p>Suggest a company: ajacques@haverford.edu. Built by Alex Jacques.</p>
   </div>
 </footer>
@@ -67,7 +67,7 @@
   var qEl = document.getElementById("q");
   var sortEl = document.getElementById("sort");
   var roundupEl = document.getElementById("roundup");
-  var ROUNDUPS = ["tmt", "healthcare", "biopharma", "healthservices", "fig", "banks", "insurance", "industrials", "aerospace", "autos", "transport", "consumer", "energy", "realestate"];
+  var ROUNDUPS = ["sp500", "fortune100", "top10", "utilities", "materials", "tmt", "healthcare", "biopharma", "healthservices", "fig", "banks", "insurance", "industrials", "aerospace", "autos", "transport", "consumer", "energy", "realestate"];
 
   function move(c) {
     var s = (c.stats || []).filter(function (x) { return /^stock/i.test(x.label); })[0];
