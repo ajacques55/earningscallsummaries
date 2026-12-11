@@ -3,15 +3,8 @@
 // announced the date, "Expected" when it comes from a calendar estimate and could move.
 // "reported": true marks a call that already happened but whose one-pager waits for the
 // next session's stock reaction. Past dates hide themselves on the page.
-window.UPCOMING_AS_OF = "Dec 8, 2026";
+window.UPCOMING_AS_OF = "Dec 10, 2026";
 window.UPCOMING = [
-  { date: "2026-12-08", ticker: "LULU", when: "After close; call 4:30 p.m. ET", status: "Confirmed", reported: true },
-  { date: "2026-12-08", ticker: "SNPS", when: "After close; call 5:00 p.m. ET", status: "Confirmed", reported: true },
-  { date: "2026-12-08", ticker: "CASY", when: "After close; call Dec 9, 8:30 a.m. ET", status: "Confirmed", reported: true },
-
-  { date: "2026-12-09", ticker: "AVGO", when: "After close; call 5:00 p.m. ET", status: "Confirmed" },
-  { date: "2026-12-09", ticker: "ADBE", when: "After close", status: "Expected" },
-  { date: "2026-12-10", ticker: "CIEN", when: "Before open; call 8:30 a.m. ET", status: "Confirmed" },
   { date: "2026-12-10", ticker: "COST", when: "After close, 4:15 p.m. ET", status: "Expected" },
   { date: "2026-12-14", ticker: "ORCL", when: "After close", status: "Expected" },
   { date: "2026-12-15", ticker: "NDSN", when: "After close", status: "Expected" },

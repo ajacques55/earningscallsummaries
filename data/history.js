@@ -2,6 +2,126 @@
 // Add an entry here whenever a company's card moves to a newer quarter.
 window.HISTORY = [
   {
+    "name": "Lululemon",
+    "ticker": "LULU",
+    "quarter": "Q2 FY2026",
+    "callDate": "Sep 3, 2026",
+    "read": "Negative",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "-4%"
+      },
+      {
+        "label": "Stock, next day",
+        "value": "-17.4%"
+      }
+    ],
+    "href": "companies/lulu-q2-fy26.html",
+    "replacedBy": "Q3 FY2026",
+    "archived": "Dec 10, 2026"
+  },
+  {
+    "name": "Synopsys",
+    "ticker": "SNPS",
+    "quarter": "Q3 FY2026",
+    "callDate": "Aug 26, 2026",
+    "read": "Positive",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "+42%"
+      },
+      {
+        "label": "Stock, next day",
+        "value": "+13.4%"
+      }
+    ],
+    "href": "companies/snps-q3-26.html",
+    "replacedBy": "Q4 FY2026",
+    "archived": "Dec 10, 2026"
+  },
+  {
+    "name": "Casey's",
+    "ticker": "CASY",
+    "quarter": "Q1 FY2027",
+    "callDate": "Sep 9, 2026",
+    "read": "Mixed",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "+24.3%"
+      },
+      {
+        "label": "Stock, call day",
+        "value": "-14.2%"
+      }
+    ],
+    "href": "companies/casy-q1-fy27.html",
+    "replacedBy": "Q2 FY2027",
+    "archived": "Dec 10, 2026"
+  },
+  {
+    "name": "Broadcom",
+    "ticker": "AVGO",
+    "quarter": "Q3 FY2026",
+    "callDate": "Sep 2, 2026",
+    "read": "Positive",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "+86%"
+      },
+      {
+        "label": "Stock, next day",
+        "value": "-2.7%"
+      }
+    ],
+    "href": "companies/avgo-q3-fy26.html",
+    "replacedBy": "Q4 FY2026",
+    "archived": "Dec 10, 2026"
+  },
+  {
+    "name": "Adobe",
+    "ticker": "ADBE",
+    "quarter": "Q3 FY2026",
+    "callDate": "Sep 10, 2026",
+    "read": "Mixed",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "+13%"
+      },
+      {
+        "label": "Stock, next day",
+        "value": "+1.4%"
+      }
+    ],
+    "href": "companies/adbe-q3-fy26.html",
+    "replacedBy": "Q4 FY2026",
+    "archived": "Dec 10, 2026"
+  },
+  {
+    "name": "Ciena",
+    "ticker": "CIEN",
+    "quarter": "Q3 FY2026",
+    "callDate": "Sep 3, 2026",
+    "read": "Mixed",
+    "stats": [
+      {
+        "label": "Revenue",
+        "value": "+37%"
+      },
+      {
+        "label": "Stock, call day",
+        "value": "-10.4%"
+      }
+    ],
+    "href": "companies/cien-q3-fy26.html",
+    "replacedBy": "Q4 FY2026",
+    "archived": "Dec 10, 2026"
+  },
+  {
     "name": "AutoZone",
     "ticker": "AZO",
     "quarter": "Q4 FY2026",

@@ -144,9 +144,9 @@ window.COMPANIES = [
 
   {
     name: "Broadcom", ticker: "AVGO", groups: ["sp500", "tmt", "fortune100", "top10"], status: "live",
-    quarter: "Q3 FY2026", callDate: "Sep 2, 2026", read: "Positive",
-    stats: [ { label: "Revenue", value: "+86%" }, { label: "Stock, next day", value: "-2.7%" } ],
-    href: "companies/avgo-q3-fy26.html"
+    quarter: "Q4 FY2026", callDate: "Dec 9, 2026", read: "Positive",
+    stats: [ { label: "Revenue", value: "+97%" }, { label: "Stock, next day", value: "+2.0%" } ],
+    href: "companies/avgo-q4-fy26.html"
   },
 
   {
@@ -945,9 +945,9 @@ window.COMPANIES = [
 
   {
     name: "Lululemon", ticker: "LULU", groups: ["sp500", "consumer"], status: "live",
-    quarter: "Q2 FY2026", callDate: "Sep 3, 2026", read: "Negative",
-    stats: [ { label: "Revenue", value: "-4%" }, { label: "Stock, next day", value: "-17.4%" } ],
-    href: "companies/lulu-q2-fy26.html"
+    quarter: "Q3 FY2026", callDate: "Dec 8, 2026", read: "Negative",
+    stats: [ { label: "Revenue", value: "-9%" }, { label: "Stock, next day", value: "+3.7%" } ],
+    href: "companies/lulu-q3-fy26.html"
   },
 
   {
@@ -1260,9 +1260,9 @@ window.COMPANIES = [
 
   {
     name: "Synopsys", ticker: "SNPS", groups: ["sp500", "tmt"], status: "live",
-    quarter: "Q3 FY2026", callDate: "Aug 26, 2026", read: "Positive",
-    stats: [ { label: "Revenue", value: "+42%" }, { label: "Stock, next day", value: "+13.4%" } ],
-    href: "companies/snps-q3-26.html"
+    quarter: "Q4 FY2026", callDate: "Dec 8, 2026", read: "Positive",
+    stats: [ { label: "Revenue", value: "+16%" }, { label: "Stock, next day", value: "+8.9%" } ],
+    href: "companies/snps-q4-fy26.html"
   },
 
   {
@@ -2100,9 +2100,9 @@ window.COMPANIES = [
 
   {
     name: "Adobe", ticker: "ADBE", groups: ["sp500", "tmt"], status: "live",
-    quarter: "Q3 FY2026", callDate: "Sep 10, 2026", read: "Mixed",
-    stats: [ { label: "Revenue", value: "+13%" }, { label: "Stock, next day", value: "+1.4%" } ],
-    href: "companies/adbe-q3-fy26.html"
+    quarter: "Q4 FY2026", callDate: "Dec 9, 2026", read: "Mixed",
+    stats: [ { label: "Revenue", value: "+11%" }, { label: "Stock, next day", value: "-2.0%" } ],
+    href: "companies/adbe-q4-fy26.html"
   },
 
   {
@@ -2520,9 +2520,9 @@ window.COMPANIES = [
 
   {
     name: "Casey's", ticker: "CASY", groups: ["sp500", "consumer"], status: "live",
-    quarter: "Q1 FY2027", callDate: "Sep 9, 2026", read: "Mixed",
-    stats: [ { label: "Revenue", value: "+24.3%" }, { label: "Stock, call day", value: "-14.2%" } ],
-    href: "companies/casy-q1-fy27.html"
+    quarter: "Q2 FY2027", callDate: "Dec 9, 2026", read: "Positive",
+    stats: [ { label: "Revenue", value: "+30.5%" }, { label: "Stock, call day", value: "+2.4%" } ],
+    href: "companies/casy-q2-fy27.html"
   },
 
   {
@@ -2583,9 +2583,9 @@ window.COMPANIES = [
 
   {
     name: "Ciena", ticker: "CIEN", groups: ["sp500", "tmt"], status: "live",
-    quarter: "Q3 FY2026", callDate: "Sep 3, 2026", read: "Mixed",
-    stats: [ { label: "Revenue", value: "+37%" }, { label: "Stock, call day", value: "-10.4%" } ],
-    href: "companies/cien-q3-fy26.html"
+    quarter: "Q4 FY2026", callDate: "Dec 10, 2026", read: "Mixed",
+    stats: [ { label: "Revenue", value: "+33%" }, { label: "Stock, call day", value: "-11.6%" } ],
+    href: "companies/cien-q4-fy26.html"
   },
 
   {
